@@ -1,6 +1,6 @@
 # 💊 Pharma Desk — Intelligent Pharmacy Management Portal
 
-🌐 **Live Demo**: [https://portfolio-nine-theta-byagy8adlj.vercel.app/](https://portfolio-nine-theta-byagy8adlj.vercel.app/)
+🌐 **Live Demo**: [https://ai-based-medicine-quality.vercel.app/](https://ai-based-medicine-quality.vercel.app/)
 
 Pharma Desk is a modern, full-stack MERN (MongoDB, Express, React, Node.js) web application designed for pharmacies to manage their inventory, billing, customers, and reminders. It features role-based access control, automated daily inventory checks, OCR-based smart medicine registration, PDF invoice generation, and dual-channel (email + browser) medication reminders.
 
